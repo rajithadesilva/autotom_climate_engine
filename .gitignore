@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# AutoTom generated simulation data
+data/input/*
+data/output/*
+!data/input/.gitkeep
+!data/output/.gitkeep

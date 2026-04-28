@@ -1,0 +1,48 @@
+site:
+  name: "University of Lincoln Riseholme glasshouse demo"
+  latitude: 53.267
+  longitude: -0.525
+  elevation_m: 18
+
+simulation:
+  first_day_of_year: 91
+  duration_days: 2
+  output_timestep_seconds: 900
+  lamp_type: "none"
+  mature_crop: true
+
+greenhouse:
+  floor_area_m2: 720
+  cover_area_m2: 870
+  air_height_m: 4.2
+  average_height_m: 4.8
+  roof_vent_area_m2: 84
+  roof_slope_deg: 22
+  heater_capacity_w_per_m2: 180
+  day_temperature_setpoint_c: 20.0
+  night_temperature_setpoint_c: 17.0
+  max_relative_humidity_pct: 85
+
+blocks:
+  rows: 2
+  columns: 3
+  names:
+    - "North-West"
+    - "North-Centre"
+    - "North-East"
+    - "South-West"
+    - "South-Centre"
+    - "South-East"
+  solar_gain_gradient_c: 1.2
+  edge_loss_c: 0.5
+  ventilation_gradient_c: 0.7
+
+weather:
+  profile: "synthetic_lincoln"
+  base_temperature_c: 10.5
+  seasonal_amplitude_c: 7.5
+  daily_amplitude_c: 4.5
+  peak_solar_w_m2: 680
+  wind_speed_m_s: 2.6
+  relative_humidity_pct: 78
+  outdoor_co2_ppm: 420

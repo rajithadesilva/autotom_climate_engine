@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autotom-climate-engine"
+version = "0.1.0"
+description = "Dockerized GreenLightPlus-based glasshouse climate demo for University of Lincoln Riseholme."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24,<2.0",
+    "pandas>=2.0,<3.0",
+    "plotly>=5.20,<6.0",
+    "pyyaml>=6.0,<7.0",
+    "scipy>=1.10,<2.0",
+    "typer>=0.12,<1.0",
+]
+
+[project.scripts]
+autotom-climate = "autotom_climate_engine.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]

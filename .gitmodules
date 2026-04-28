@@ -1,0 +1,3 @@
+[submodule "external/GreenLightPlus"]
+	path = external/GreenLightPlus
+	url = https://github.com/greenpeer/GreenLightPlus.git
